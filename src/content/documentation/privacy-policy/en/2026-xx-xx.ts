@@ -940,7 +940,7 @@ export const privacyPolicyEn2026XXXX = {
             },
             {
               type: "paragraph",
-              text: "Closing an Account does not necessarily result in the immediate deletion of all Personal Information where its retention remains necessary or authorized under this Policy or applicable laws.",
+              text: "Closing or deleting an Account does not necessarily result in the immediate deletion of all Personal Information. Yumf may retain certain Personal Information after an Account has been deleted where retention remains necessary or permitted under this Policy or applicable laws, including to comply with legal obligations, prevent or investigate fraud, resolve disputes, protect the rights of Yumf or third parties, maintain required records, or ensure the security and integrity of the Platform.",
             },
           ],
         },
@@ -1278,6 +1278,10 @@ export const privacyPolicyEn2026XXXX = {
             {
               type: "paragraph",
               text: "Yumf may nevertheless retain certain Personal Information where its retention remains required or permitted, including to comply with a legal obligation, prevent fraud, resolve a dispute or protect its rights.",
+            },
+            {
+              type: "paragraph",
+              text: "When a User requests deletion of their Account, Yumf may disable access to the Account and initiate its deletion process while retaining, archiving, deleting, destroying or anonymizing the Personal Information associated with the Account in accordance with the retention rules described in this Policy and applicable laws.",
             },
           ],
         },

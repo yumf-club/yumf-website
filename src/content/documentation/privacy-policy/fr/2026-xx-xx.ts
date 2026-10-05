@@ -940,7 +940,7 @@ export const privacyPolicyFr2026XXXX = {
             },
             {
               type: "paragraph",
-              text: "La fermeture d’un Compte n’entraîne pas nécessairement la suppression immédiate de tous les Renseignements personnels lorsque leur conservation demeure nécessaire ou autorisée conformément à la présente Politique ou aux lois applicables.",
+              text: "La fermeture ou la suppression d’un Compte n’entraîne pas nécessairement la suppression immédiate de tous les Renseignements personnels. Yumf peut conserver certains Renseignements personnels après la suppression d’un Compte lorsque leur conservation demeure nécessaire ou permise en vertu de la présente Politique ou des lois applicables, notamment afin de respecter ses obligations légales, de prévenir ou d’enquêter sur la fraude, de résoudre des différends, de protéger les droits de Yumf ou de tiers, de conserver les registres requis ou d’assurer la sécurité et l’intégrité de la Plateforme.",
             },
           ],
         },
@@ -1279,6 +1279,10 @@ export const privacyPolicyFr2026XXXX = {
             {
               type: "paragraph",
               text: "Yumf peut toutefois conserver certains Renseignements personnels lorsque leur conservation demeure requise ou autorisée, notamment afin de respecter une obligation légale, de prévenir la fraude, de régler un différend ou de protéger ses droits.",
+            },
+            {
+              type: "paragraph",
+              text: "Lorsqu’un Utilisateur demande la suppression de son Compte, Yumf peut désactiver l’accès au Compte et entreprendre son processus de suppression, tout en conservant, archivant, supprimant, détruisant ou anonymisant les Renseignements personnels associés au Compte conformément aux règles de conservation décrites dans la présente Politique et aux lois applicables.",
             },
           ],
         },

@@ -11,8 +11,6 @@ import {
 } from "@/content/manufacturer/planAssets";
 
 import subscriptionPlansFixture from "@/content/manufacturer/fixtures/retrieveSubscriptionPlans.json";
-import planLimitsFixture from "@/content/manufacturer/fixtures/retrievePlanLimits.json";
-import planProgramsFixture from "@/content/manufacturer/fixtures/retrievePlanPrograms.json";
 
 type Language = "fr" | "en";
 
@@ -51,7 +49,6 @@ type ProgramFixture = {
   displayOrder: number;
   programType: string;
   translations: readonly {
-    translationKey: string;
     value: string;
   }[];
 };
@@ -68,8 +65,11 @@ const limitOrder: readonly PlanLimitKey[] = [
 /*
  * Temporary presentation data.
  *
- * The backend will eventually become the source of truth for
- * plan names and prices.
+ * Accent colors remain presentation-specific and therefore stay on the
+ * website rather than coming from the subscription plan API.
+ *
+ * English names are temporarily kept here because the current fixture
+ * contains only one translated value without locale metadata.
  */
 const temporaryPlanMetadata = {
   1: {
@@ -77,7 +77,6 @@ const temporaryPlanMetadata = {
       fr: "J’y goûte",
       en: "I Taste It",
     },
-    monthlyPrice: null,
     accentColor: "#28CC18",
   },
 
@@ -86,7 +85,6 @@ const temporaryPlanMetadata = {
       fr: "J’aime ça",
       en: "I Like It",
     },
-    monthlyPrice: 69.99,
     accentColor: "#F5B400",
   },
 
@@ -95,7 +93,6 @@ const temporaryPlanMetadata = {
       fr: "J’adore ça",
       en: "I Love It",
     },
-    monthlyPrice: 149.99,
     accentColor: "#2647FF",
   },
 
@@ -104,7 +101,6 @@ const temporaryPlanMetadata = {
       fr: "J’en raffole!",
       en: "I'm Crazy About It!",
     },
-    monthlyPrice: 249.99,
     accentColor: "#F72585",
   },
 } as const;
@@ -150,16 +146,7 @@ function formatPrice(
     },
   ).format(value);
 
-  return `${formattedPrice}`;
-}
-
-function flattenLimits(limits: Record<string, Record<string, number>>) {
-  return Object.entries(limits).flatMap(([entity, entityLimits]) =>
-    Object.entries(entityLimits).map(([limit, value]) => ({
-      key: `${entity}_${limit}`,
-      value,
-    })),
-  );
+  return formattedPrice;
 }
 
 function formatLimitLabel({
@@ -192,82 +179,76 @@ function formatLimitLabel({
 
 function getProgramTranslation(program: ProgramFixture, language: Language) {
   /*
-   * Temporary behavior matching the current fixture/backend response:
-   * translations[0] = EN
-   * translations[1] = FR
+   * Temporary behavior matching the current fixture/backend response.
    *
-   * Once the backend resolves translations using language directly,
-   * this helper can disappear.
+   * The response currently contains a translated value without locale
+   * metadata. Until the backend returns locale-aware translations, use
+   * that value for French and the program enum name as the English
+   * fallback.
    */
-  const translationIndex = language === "fr" ? 1 : 0;
+  if (language === "fr") {
+    return program.translations[0]?.value ?? program.name;
+  }
 
-  return program.translations[translationIndex]?.value ?? program.name;
+  return program.name;
 }
 
-function getSubscriptionPlanDisplayOrder(subscriptionPlanId: number) {
-  const plan = subscriptionPlansFixture.plans.find(
-    (item) => Number(item.subscriptionPlanId) === subscriptionPlanId,
-  );
+function getPlanName({
+  planId,
+  translation,
+  language,
+}: {
+  planId: keyof typeof temporaryPlanMetadata;
+  translation?: string;
+  language: Language;
+}) {
+  if (language === "fr" && translation) {
+    return translation;
+  }
 
-  return plan?.displayOrder ?? subscriptionPlanId;
-}
-
-function getCumulativePrograms(subscriptionPlanId: number) {
-  const currentDisplayOrder =
-    getSubscriptionPlanDisplayOrder(subscriptionPlanId);
-
-  const programs = planProgramsFixture.plans
-    .filter((plan) => {
-      const planDisplayOrder = getSubscriptionPlanDisplayOrder(
-        Number(plan.subscriptionPlanId),
-      );
-
-      return planDisplayOrder <= currentDisplayOrder;
-    })
-    .flatMap((plan) => plan.programs as ProgramFixture[])
-    .sort((a, b) => a.displayOrder - b.displayOrder);
-
-  return Array.from(
-    new Map(programs.map((program) => [program.id, program])).values(),
-  );
+  return temporaryPlanMetadata[planId].name[language];
 }
 
 export function ManufacturerPlans({
   content,
   language,
 }: ManufacturerPlansProps) {
-  const plans = subscriptionPlansFixture.plans
-    .filter((plan) => Number(plan.subscriptionPlanId) <= 4)
+  const subscriptionPlans =
+    subscriptionPlansFixture.data.retrieveSubscriptionPlans.subscriptionPlans;
+
+  const plans = subscriptionPlans
+    .filter((plan) => plan.id <= 4)
     .sort((a, b) => a.displayOrder - b.displayOrder)
     .map((plan) => {
-      const subscriptionPlanId = Number(
-        plan.subscriptionPlanId,
-      ) as keyof typeof temporaryPlanMetadata;
+      const subscriptionPlanId = plan.id as keyof typeof temporaryPlanMetadata;
 
       const metadata = temporaryPlanMetadata[subscriptionPlanId];
 
-      const limitFixture = planLimitsFixture.plans.find(
-        (item) => Number(item.subscriptionPlanId) === subscriptionPlanId,
+      const cadPrice = plan.currentVersion.prices.find(
+        (price) => price.currency === "CAD",
       );
 
-      const flattenedLimits = flattenLimits(
-        (limitFixture?.limits ?? {}) as Record<string, Record<string, number>>,
-      );
+      const monthlyPrice =
+        cadPrice && cadPrice.priceCentsPerMonth > 0
+          ? cadPrice.priceCentsPerMonth / 100
+          : null;
 
       const limits = limitOrder.flatMap((key) => {
-        const limit = flattenedLimits.find((item) => item.key === key);
+        const limit = plan.subscriptionPlanLimits.find(
+          (item) => `${item.entityType}_${item.limitType}` === key,
+        );
 
-        if (!limit || limit.value === 0) {
+        if (!limit || limit.limitValue === 0) {
           return [];
         }
 
         return [
           {
             key,
-            value: limit.value,
+            value: limit.limitValue,
             label: formatLimitLabel({
               key,
-              value: limit.value,
+              value: limit.limitValue,
               content,
               language,
             }),
@@ -276,8 +257,9 @@ export function ManufacturerPlans({
         ];
       });
 
-      const programs = getCumulativePrograms(subscriptionPlanId).flatMap(
-        (program) => {
+      const programs = [...plan.availablePrograms]
+        .sort((a, b) => a.program.displayOrder - b.program.displayOrder)
+        .flatMap(({ program }) => {
           const programType = program.programType as PlanProgramKey;
 
           const icon = planProgramPictograms[programType];
@@ -289,17 +271,20 @@ export function ManufacturerPlans({
           return [
             {
               programType,
-              label: getProgramTranslation(program, language),
+              label: getProgramTranslation(program as ProgramFixture, language),
               icon,
             },
           ];
-        },
-      );
+        });
 
       return {
         subscriptionPlanId,
-        name: metadata.name[language],
-        price: formatPrice(metadata.monthlyPrice, language, content.free),
+        name: getPlanName({
+          planId: subscriptionPlanId,
+          translation: plan.translations[0]?.value,
+          language,
+        }),
+        price: formatPrice(monthlyPrice, language, content.free),
         accentColor: metadata.accentColor,
         icon: planIcons[subscriptionPlanId],
         limits,

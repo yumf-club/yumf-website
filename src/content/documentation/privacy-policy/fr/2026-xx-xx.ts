@@ -1175,7 +1175,7 @@ export const privacyPolicyFr2026XXXX = {
                 "au traitement des Reçus;",
                 "aux fonctionnalités faisant appel à l’intelligence artificielle;",
                 "à l’analyse des données;",
-                "au traitement des paiements et des abonnements;",
+                "au traitement des paiements, à la gestion des abonnements et à la facturation;",
                 "à toute autre fonctionnalité nécessaire à la prestation des Services.",
               ],
             },

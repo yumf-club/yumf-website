@@ -1166,7 +1166,7 @@ export const termsOfUseFr: LocalizedDocument = {
             },
             {
               type: "paragraph",
-              text: "Lorsqu’un Club cesse définitivement d’être offert sur la Plateforme, les Points qui y sont associés expirent automatiquement. Ils ne peuvent être transférés vers un autre Club, convertis en argent ni donner lieu à une indemnité.",
+              text: "Lorsqu’un Club cesse définitivement d’être offert sur la Plateforme conformément à la section 40 – Retrait d’un Club, les Points qui demeurent associés à ce Club expirent et ne peuvent plus être utilisés. Ils ne peuvent être transférés vers un autre Club, convertis en argent ni donner lieu à une indemnité de la part de Yumf. Cette expiration n’a toutefois pas pour effet de libérer le Fabricant des obligations ou responsabilités qui existaient avant la prise d’effet du retrait, sous réserve des présentes Conditions et des lois applicables.",
             },
             {
               type: "paragraph",
@@ -1892,127 +1892,82 @@ export const termsOfUseFr: LocalizedDocument = {
           title: "Plans d’abonnement",
           content: [
             {
-              type: "heading",
-              level: 3,
-              text: "39.1 Plans offerts",
+              type: "paragraph",
+              text: "L’accès à certaines fonctionnalités de la Plateforme offertes aux Fabricants est assujetti au plan d’abonnement applicable au Club.",
             },
             {
               type: "paragraph",
-              text: "L’exploitation d’un Club sur la Plateforme est assujettie au plan d’abonnement choisi par le Fabricant parmi ceux offerts par Yumf.",
+              text: "Yumf peut offrir plusieurs plans d’abonnement, incluant notamment un plan gratuit, un ou plusieurs plans payants ainsi qu’un plan personnalisé adapté aux besoins particuliers d’un Fabricant.",
             },
             {
               type: "paragraph",
-              text: "Yumf offre différents plans d’abonnement pouvant notamment comprendre un plan gratuit, un ou plusieurs plans payants ainsi que, lorsque Yumf le permet, un plan personnalisé adapté aux besoins particuliers d’un Fabricant.",
+              text: "Chaque plan d’abonnement peut comporter des fonctionnalités, des limites d’utilisation, des capacités, des Programmes disponibles et des frais différents. Les caractéristiques, limites, frais et autres modalités d’un plan personnalisé peuvent être déterminés individuellement avec le Fabricant et différer de ceux des autres plans offerts sur la Plateforme.",
             },
             {
               type: "paragraph",
-              text: "Les caractéristiques, fonctionnalités, Services, capacités, limitations, ressources, niveaux d’accompagnement ainsi que toute autre modalité applicable à chacun des plans d’abonnement sont présentés sur la Plateforme ou autrement communiqués par Yumf.",
-            },
-            {
-              type: "paragraph",
-              text: "Selon le plan d’abonnement choisi, le Fabricant peut notamment bénéficier :",
-            },
-            {
-              type: "list",
-              style: "bullet",
-              items: [
-                "d’un nombre différent de Programmes pouvant être publiés;",
-                "d’un nombre différent de Produits participants, de points de vente, d’utilisateurs ou d’autres ressources pouvant être configurés;",
-                "de fonctionnalités, de Services, de données analytiques ou de niveaux d’accompagnement différents;",
-                "de limitations d’utilisation, de capacités ou d’autres restrictions propres au plan applicable.",
-              ],
-            },
-            {
-              type: "paragraph",
-              text: "Les limites prévues par le plan d’abonnement applicable peuvent notamment restreindre l’accès à certaines fonctionnalités, limiter l’utilisation de certains Services ou empêcher la création, la configuration ou la gestion de certaines ressources lorsque les limites applicables sont atteintes.",
-            },
-            {
-              type: "paragraph",
-              text: "Yumf peut créer, modifier, renommer, remplacer ou retirer un plan d’abonnement, sous réserve des engagements déjà souscrits envers les Fabricants concernés. Lorsqu’une telle modification est susceptible d’avoir une incidence importante sur un abonnement en cours, Yumf en avisera les Fabricants concernés dans un délai raisonnable.",
+              text: "Les caractéristiques, limites et frais applicables à chaque plan sont ceux présentés sur la Plateforme ou autrement communiqués au Fabricant au moment de la souscription ou du changement de plan.",
             },
 
             {
               type: "heading",
               level: 3,
-              text: "39.2 Frais, facturation et taxes",
+              text: "39.1 – Facturation",
             },
             {
               type: "paragraph",
-              text: "Le Fabricant peut exploiter un Club au moyen du plan gratuit offert par Yumf ou souscrire à l’un des plans d’abonnement payants proposés sur la Plateforme.",
+              text: "Lorsqu’un Fabricant choisit un plan payant, les frais applicables sont facturés selon la fréquence et les modalités indiquées au moment de la souscription.",
             },
             {
               type: "paragraph",
-              text: "Le plan gratuit est offert sans frais et demeure assujetti aux limitations qui lui sont applicables. Les plans d’abonnement payants permettent notamment d’accéder à des fonctionnalités, des capacités, des Services ou des niveaux d’accompagnement supplémentaires conformément au plan choisi.",
+              text: "Le Fabricant autorise Yumf et son fournisseur de services de paiement à débiter le mode de paiement associé à son Compte pour les montants dus relativement à son plan d’abonnement, incluant les taxes applicables.",
             },
             {
               type: "paragraph",
-              text: "Le Fabricant qui souscrit à un plan d’abonnement payant s’engage à acquitter les frais applicables conformément au plan choisi et aux modalités de paiement offertes par la Plateforme.",
+              text: "Le Fabricant est responsable de maintenir un mode de paiement valide et à jour lorsqu’un paiement est requis.",
             },
             {
               type: "paragraph",
-              text: "Les frais applicables sont ceux affichés au moment de la souscription, du renouvellement ou de toute modification du plan d’abonnement.",
-            },
-            {
-              type: "paragraph",
-              text: "Sauf indication contraire, les abonnements payants sont facturés mensuellement et à l’avance. Le Fabricant autorise Yumf ou son fournisseur de services de paiement à percevoir les sommes dues au moyen du mode de paiement qu’il a désigné.",
-            },
-            {
-              type: "paragraph",
-              text: "Le Fabricant est responsable de maintenir à jour ses renseignements de facturation ainsi qu’un mode de paiement valide pendant toute la durée de son abonnement.",
-            },
-            {
-              type: "paragraph",
-              text: "Sauf disposition contraire prévue par les lois applicables ou par une politique de remboursement de Yumf, les frais déjà payés ne sont pas remboursables. Le passage à un plan comportant moins de fonctionnalités, de capacités ou de Services ne donne droit à aucun remboursement, crédit ou ajustement pour la période de facturation en cours.",
-            },
-            {
-              type: "paragraph",
-              text: "Yumf peut modifier les frais applicables à ses plans d’abonnement pour les périodes de renouvellement futures. Lorsqu’une telle modification est susceptible d’avoir une incidence sur un abonnement en cours, Yumf en avisera le Fabricant dans un délai raisonnable avant son entrée en vigueur.",
-            },
-            {
-              type: "paragraph",
-              text: "Sauf indication contraire, les frais applicables sont exclusifs des taxes de vente, lesquelles sont ajoutées lorsque les lois applicables l’exigent.",
-            },
-            {
-              type: "paragraph",
-              text: "Le Fabricant demeure responsable du respect de ses obligations fiscales, comptables et déclaratives découlant de son utilisation des Services. Yumf n’agit pas à titre de conseiller fiscal, comptable ou juridique et ne fournit aucun avis relativement à ces obligations.",
-            },
-            {
-              type: "paragraph",
-              text: "Lorsque les lois applicables l’exigent, Yumf perçoit, déclare et remet les taxes applicables relativement aux frais facturés au Fabricant.",
+              text: "Les paiements peuvent être traités par un fournisseur de services de paiement tiers. Yumf ne conserve pas nécessairement les renseignements complets relatifs au mode de paiement utilisé.",
             },
 
             {
               type: "heading",
               level: 3,
-              text: "39.3 Modification, résiliation et défaut de paiement",
+              text: "39.2 – Changement de plan",
             },
             {
               type: "paragraph",
-              text: "Le Fabricant peut modifier son plan d’abonnement ou y mettre fin en tout temps conformément aux modalités offertes par la Plateforme. Toute modification prend effet selon les modalités communiquées par Yumf au moment du changement de plan.",
+              text: "Le Fabricant peut demander à passer à un autre plan d’abonnement offert sur la Plateforme, y compris au plan gratuit, sous réserve des conditions, des fonctionnalités et des limites applicables au plan visé.",
             },
             {
               type: "paragraph",
-              text: "Sauf indication contraire, la résiliation d’un abonnement payant prend effet à la fin de la période de facturation en cours. Jusqu’à cette date, le Fabricant continue de bénéficier des fonctionnalités, des capacités et des Services associés au plan souscrit.",
+              text: "Lorsqu’un changement est effectué vers un plan comportant des limites ou des fonctionnalités inférieures, Yumf peut exiger que le Fabricant réduise ou ajuste préalablement son utilisation ou la configuration de son Club afin de respecter les conditions du plan visé. Yumf peut empêcher le changement de plan tant que ces conditions ne sont pas satisfaites.",
             },
             {
               type: "paragraph",
-              text: "À la prise d’effet de la résiliation, le plan gratuit devient le plan applicable au Club, sous réserve que celui-ci satisfasse aux conditions d’admissibilité de ce plan.",
+              text: "Certaines conséquences d’un changement de plan qui n’empêchent pas celui-ci peuvent être communiquées au Fabricant avant sa confirmation, notamment lorsqu’elles ont pour effet de réduire l’accès à certaines fonctionnalités, données ou capacités de la Plateforme.",
             },
             {
               type: "paragraph",
-              text: "Si l’utilisation du Club excède les limitations du plan gratuit, le Fabricant doit réduire son utilisation afin de respecter les limitations applicables ou souscrire à un plan lui permettant de maintenir les fonctionnalités ou les capacités requises.",
+              text: "Un changement de plan peut entraîner un ajustement au prorata des frais applicables. Lorsqu’un tel ajustement produit un crédit, celui-ci peut être porté au compte du Fabricant et appliqué à des frais futurs conformément aux modalités du fournisseur de services de paiement. Sauf lorsque les lois applicables l’exigent ou lorsque Yumf l’autorise expressément, un tel crédit n’est pas remboursable en argent.",
             },
             {
               type: "paragraph",
-              text: "Yumf peut identifier les ressources excédentaires afin de faciliter cette transition, mais le choix des ressources à supprimer, à désactiver ou à modifier demeure la responsabilité du Fabricant.",
+              text: "Le passage au plan gratuit constitue un changement de plan et non le retrait du Club. Sous réserve des limites et fonctionnalités du plan gratuit, le Club, ses Membres ainsi que l’historique de fidélisation qui lui est associé continuent d’exister sur la Plateforme.",
+            },
+
+            {
+              type: "heading",
+              level: 3,
+              text: "39.3 – Cessation de l’utilisation des Services",
             },
             {
               type: "paragraph",
-              text: "Tant que le Club ne respecte pas les limitations applicables au plan en vigueur, Yumf peut limiter l’accès à certaines fonctionnalités ou à certains Services jusqu’à ce que la situation soit régularisée.",
+              text: "Un Fabricant qui ne souhaite plus utiliser un plan payant peut réduire ou ajuster son utilisation et la configuration de son Club afin de satisfaire aux conditions du plan gratuit, puis passer à ce plan conformément à la présente section.",
             },
             {
               type: "paragraph",
-              text: "En cas de défaut de paiement, de refus de paiement ou d’impossibilité de percevoir les sommes dues, Yumf peut suspendre l’accès à tout ou partie des fonctionnalités ou des Services associés au plan d’abonnement applicable, assujettir le Club aux limitations d’un autre plan offert par Yumf, notamment le plan gratuit lorsqu’il est applicable, ou exercer tout autre recours prévu par les présentes Conditions ou les lois applicables.",
+              text: "Le passage au plan gratuit n’entraîne pas automatiquement le retrait de la publication du Club. Un Fabricant qui souhaite cesser définitivement d’offrir son Club sur la Plateforme doit suivre la procédure de retrait prévue à la section 40 – Retrait d’un Club.",
             },
           ],
         },
@@ -2023,67 +1978,59 @@ export const termsOfUseFr: LocalizedDocument = {
           content: [
             {
               type: "paragraph",
-              text: "Le Fabricant peut, en tout temps, demander le retrait définitif de son Club de la Plateforme conformément au processus établi par Yumf.",
+              text: "Un Fabricant qui souhaite cesser définitivement d’offrir son Club sur la Plateforme doit d’abord, lorsque cela est applicable, réduire ou ajuster son utilisation et la configuration de son Club afin de passer au plan gratuit conformément à la section 39 – Plans d’abonnement.",
             },
+            {
+              type: "paragraph",
+              text: "Une fois le plan gratuit applicable, le Fabricant peut communiquer avec Yumf afin de demander que son Club cesse d’être publié. Le retrait définitif d’un Club ne peut être effectué directement par le Fabricant au moyen de la Plateforme.",
+            },
+
             {
               type: "heading",
               level: 3,
-              text: "Confirmation du retrait",
+              text: "40.1 – Examen de la demande et obligations envers les Membres",
             },
             {
               type: "paragraph",
-              text: "Avant de procéder au retrait définitif d’un Club, Yumf informe le Fabricant des principales conséquences de cette décision, notamment sur les Membres du Club, les Avantages de fidélisation et les Récompenses qui pourraient être affectés. Le Fabricant doit confirmer sa demande après avoir pris connaissance de ces informations.",
+              text: "Avant qu’un Club cesse d’être publié, Yumf peut examiner la situation du Club, notamment les soldes de Points en circulation, les Récompenses pouvant encore être réclamées, les demandes de Récompense déjà confirmées ainsi que toute autre obligation en suspens envers les Membres.",
             },
+            {
+              type: "paragraph",
+              text: "Le Fabricant demeure responsable des Points dont il a permis l’attribution à ses Membres dans le cadre de son Club ainsi que des engagements découlant des Programmes et des Récompenses qu’il a offerts. Il lui appartient de gérer ces obligations de bonne foi avant que son Club puisse être retiré définitivement.",
+            },
+            {
+              type: "paragraph",
+              text: "Le retrait du Club ne peut être utilisé dans le but de se soustraire aux obligations existantes du Fabricant envers ses Membres. Yumf peut retarder ou refuser une demande de retrait lorsqu’elle a des motifs raisonnables de croire que des obligations importantes envers les Membres demeurent en suspens ou que des mesures supplémentaires sont nécessaires afin d’assurer une cessation ordonnée du Club.",
+            },
+            {
+              type: "paragraph",
+              text: "Yumf peut déterminer, en consultation avec le Fabricant lorsque cela est approprié, les mesures devant être prises avant que le Club cesse d’être publié, en tenant compte notamment de la situation du Club, des Avantages de fidélisation encore en circulation et des obligations du Fabricant envers ses Membres.",
+            },
+
             {
               type: "heading",
               level: 3,
-              text: "Conséquences du retrait",
+              text: "40.2 – Effets du retrait",
             },
             {
               type: "paragraph",
-              text: "À compter de la prise d’effet du retrait, le Fabricant perd l’accès au Club ainsi qu’aux fonctionnalités, Programmes, outils de gestion, données opérationnelles et autres ressources qui y sont associés.",
+              text: "Lorsque Yumf confirme que le retrait du Club a pris effet, celui-ci cesse d’être offert sur la Plateforme et les Membres ne peuvent plus effectuer de nouveaux Achats admissibles, accumuler de nouveaux Avantages de fidélisation ni participer à de nouveaux Programmes dans ce Club.",
             },
             {
               type: "paragraph",
-              text: "Le retrait d’un Club met fin à la participation des Membres à ce Club ainsi qu’à leur possibilité d’accumuler ou d’utiliser de nouveaux Avantages de fidélisation dans ce Club.",
+              text: "Lorsqu’un Club cesse définitivement d’être offert sur la Plateforme, les Points qui demeurent associés à ce Club expirent et ne peuvent être transférés vers un autre Club, convertis en argent ni donner lieu à une indemnité de la part de Yumf. Cette expiration n’a toutefois pas pour effet de libérer le Fabricant des obligations ou responsabilités qui existaient avant la prise d’effet du retrait, sous réserve des présentes Conditions et des lois applicables.",
             },
             {
               type: "paragraph",
-              text: "À compter du retrait définitif du Club, les Points qui y sont associés expirent conformément aux présentes Conditions. Les Timbres et les Cartes produit demeurent assujettis aux règles d’expiration du Programme auquel ils sont associés et cessent, en tout état de cause, de pouvoir être utilisés lorsque le Club n’est plus offert sur la Plateforme.",
+              text: "Les Timbres et les Cartes produit demeurent assujettis aux règles d’expiration du Programme auquel ils sont associés.",
             },
             {
               type: "paragraph",
-              text: "Le retrait d’un Club ne libère pas le Fabricant des obligations nées avant sa prise d’effet, notamment celles relatives aux frais exigibles, aux demandes de Récompense déjà confirmées, aux Récompenses devant encore être remises, aux obligations fiscales ou à toute autre obligation découlant des présentes Conditions ou des lois applicables.",
-            },
-            {
-              type: "heading",
-              level: 3,
-              text: "Conservation et utilisation des données",
+              text: "Toute demande de Récompense confirmée avant la prise d’effet du retrait demeure sous la responsabilité du Fabricant conformément aux présentes Conditions.",
             },
             {
               type: "paragraph",
-              text: "Le retrait d’un Club n’entraîne pas nécessairement la suppression des données générées dans le cadre de son utilisation de la Plateforme.",
-            },
-            {
-              type: "paragraph",
-              text: "Sous réserve des présentes Conditions, de la Politique de confidentialité et des lois applicables, Yumf peut conserver, utiliser ou archiver les données lorsque cela demeure nécessaire afin de respecter ses obligations légales, d’exercer ou de défendre ses droits, d’assurer la sécurité et l’intégrité de la Plateforme ou pour toute autre fin permise par les lois applicables.",
-            },
-            {
-              type: "paragraph",
-              text: "Yumf peut également conserver et continuer d’utiliser les données agrégées, anonymisées ou dépersonnalisées ainsi que les analyses, statistiques, comparatifs, tendances, modèles et autres actifs informationnels dérivés de l’utilisation de la Plateforme, conformément aux présentes Conditions, à la Politique de confidentialité et aux lois applicables.",
-            },
-            {
-              type: "paragraph",
-              text: "Le retrait d’un Club n’a pas pour effet de retirer à Yumf les droits qu’elle détient sur ces actifs informationnels ni d’empêcher leur utilisation ultérieure, notamment dans le cadre d’analyses transversales portant sur l’écosystème de la Plateforme, pourvu que celles-ci ne permettent pas d’identifier directement ou indirectement un Membre ou un Fabricant.",
-            },
-            {
-              type: "heading",
-              level: 3,
-              text: "Extraction et transfert des données",
-            },
-            {
-              type: "paragraph",
-              text: "Sauf lorsque les lois applicables l’exigent ou lorsqu’une fonctionnalité de la Plateforme le permet expressément, le Fabricant ne peut exiger l’extraction, la remise, la récupération ou le transfert des données commerciales, analytiques, historiques ou opérationnelles générées par la Plateforme relativement à son Club.",
+              text: "Yumf peut conserver les renseignements et données associés au Club lorsque cette conservation demeure nécessaire afin de respecter ses obligations légales, de protéger les droits des Utilisateurs, d’assurer l’intégrité de la Plateforme ou conformément à la Politique de confidentialité.",
             },
           ],
         },

@@ -113,6 +113,7 @@ export function MobileNav({ language }: MobileNavProps) {
           className="overflow-y-auto px-6 py-4"
         >
           <SheetClose
+           nativeButton={false}
             render={
               <Link
                 href={`/${language}${routes.why}`}
@@ -124,6 +125,7 @@ export function MobileNav({ language }: MobileNavProps) {
           </SheetClose>
 
           <SheetClose
+           nativeButton={false}
             render={
               <Link
                 href={`/${language}${routes.experience}`}
@@ -135,6 +137,7 @@ export function MobileNav({ language }: MobileNavProps) {
           </SheetClose>
 
           <SheetClose
+           nativeButton={false}
             render={
               <Link
                 href={`/${language}${routes.manufacturer}`}
@@ -175,6 +178,7 @@ export function MobileNav({ language }: MobileNavProps) {
             {documentationOpen && (
               <div className="pb-3 pl-4">
                 <SheetClose
+                 nativeButton={false}
                   render={
                     <Link
                       href={`/${language}${routes.documentation.whyYumfExists}`}
@@ -186,6 +190,7 @@ export function MobileNav({ language }: MobileNavProps) {
                 </SheetClose>
 
                 <SheetClose
+                  nativeButton={false}
                   render={
                     <Link
                       href={`/${language}${routes.documentation.loyaltyInTransformation}`}
@@ -197,6 +202,7 @@ export function MobileNav({ language }: MobileNavProps) {
                 </SheetClose>
 
                 <SheetClose
+                  nativeButton={false}
                   render={
                     <Link
                       href={`/${language}${routes.documentation.yumfFoundations}`}
@@ -208,6 +214,7 @@ export function MobileNav({ language }: MobileNavProps) {
                 </SheetClose>
 
                 <SheetClose
+                  nativeButton={false}
                   render={
                     <Link
                       href={`/${language}${routes.documentation.whereYumfFits}`}

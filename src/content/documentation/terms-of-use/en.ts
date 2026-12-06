@@ -1394,7 +1394,7 @@ export const termsOfUseEn: LocalizedDocument = {
             },
             {
               type: "paragraph",
-              text: "When a Club permanently ceases to be offered on the Platform, the Points associated with it automatically expire. They cannot be transferred to another Club, converted into cash or give rise to compensation.",
+              text: "When a Club permanently ceases to be offered on the Platform in accordance with Section 40 – Removal of a Club, any Points that remain associated with that Club expire and can no longer be used. They cannot be transferred to another Club, converted into cash or give rise to compensation from Yumf. Such expiration does not, however, release the Manufacturer from any obligations or liabilities that existed before the removal took effect, subject to these Terms and applicable laws.",
             },
             {
               type: "paragraph",
@@ -2117,127 +2117,82 @@ export const termsOfUseEn: LocalizedDocument = {
           title: "Subscription Plans",
           content: [
             {
-              type: "heading",
-              level: 3,
-              text: "39.1 Available Plans",
+              type: "paragraph",
+              text: "Access to certain Platform features offered to Manufacturers is subject to the subscription plan applicable to the Club.",
             },
             {
               type: "paragraph",
-              text: "Operation of a Club on the Platform is subject to the subscription plan selected by the Manufacturer from among those offered by Yumf.",
+              text: "Yumf may offer several subscription plans, including a free plan, one or more paid plans and a custom plan tailored to the particular needs of a Manufacturer.",
             },
             {
               type: "paragraph",
-              text: "Yumf offers different subscription plans, which may include a free plan, one or more paid plans and, where permitted by Yumf, a custom plan tailored to the particular needs of a Manufacturer.",
+              text: "Each subscription plan may include different features, usage limits, capacities, available Programs and fees. The features, limits, fees and other terms of a custom plan may be determined individually with the Manufacturer and may differ from those of other plans offered on the Platform.",
             },
             {
               type: "paragraph",
-              text: "The features, Services, capacities, limitations, resources, levels of support and any other terms applicable to each subscription plan are presented on the Platform or otherwise communicated by Yumf.",
-            },
-            {
-              type: "paragraph",
-              text: "Depending on the subscription plan selected, the Manufacturer may, among other things, have access to:",
-            },
-            {
-              type: "list",
-              style: "bullet",
-              items: [
-                "a different number of Programs that may be published;",
-                "a different number of Participating Products, points of sale, users or other resources that may be configured;",
-                "different features, Services, Analytics Data or levels of support;",
-                "usage limits, capacities or other restrictions specific to the applicable plan.",
-              ],
-            },
-            {
-              type: "paragraph",
-              text: "The limits of the applicable subscription plan may restrict access to certain features, limit the use of certain Services or prevent the creation, configuration or management of certain resources once the applicable limits have been reached.",
-            },
-            {
-              type: "paragraph",
-              text: "Yumf may create, modify, rename, replace or discontinue a subscription plan, subject to existing commitments to affected Manufacturers. Where such a change is likely to materially affect an existing subscription, Yumf will provide the affected Manufacturers with reasonable notice.",
+              text: "The features, limits and fees applicable to each plan are those presented on the Platform or otherwise communicated to the Manufacturer at the time of subscription or a plan change.",
             },
 
             {
               type: "heading",
               level: 3,
-              text: "39.2 Fees, Billing and Taxes",
+              text: "39.1 – Billing",
             },
             {
               type: "paragraph",
-              text: "The Manufacturer may operate a Club using the free plan offered by Yumf or subscribe to one of the paid subscription plans offered on the Platform.",
+              text: "When a Manufacturer selects a paid plan, the applicable fees are billed according to the frequency and terms indicated at the time of subscription.",
             },
             {
               type: "paragraph",
-              text: "The free plan is offered at no charge and remains subject to its applicable limitations. Paid subscription plans provide access to additional features, capacities, Services or levels of support in accordance with the selected plan.",
+              text: "The Manufacturer authorizes Yumf and its payment service provider to charge the payment method associated with its Account for amounts due in connection with its subscription plan, including applicable taxes.",
             },
             {
               type: "paragraph",
-              text: "A Manufacturer that subscribes to a paid subscription plan agrees to pay the applicable fees in accordance with the selected plan and the payment methods offered by the Platform.",
+              text: "The Manufacturer is responsible for maintaining a valid and up-to-date payment method whenever payment is required.",
             },
             {
               type: "paragraph",
-              text: "The applicable fees are those displayed at the time of subscription, renewal or any change to the subscription plan.",
-            },
-            {
-              type: "paragraph",
-              text: "Unless otherwise indicated, paid subscriptions are billed monthly in advance. The Manufacturer authorizes Yumf or its payment service provider to charge the amounts due using the payment method designated by the Manufacturer.",
-            },
-            {
-              type: "paragraph",
-              text: "The Manufacturer is responsible for keeping its billing information up to date and maintaining a valid payment method throughout the term of its subscription.",
-            },
-            {
-              type: "paragraph",
-              text: "Except as otherwise required by applicable laws or provided by a Yumf refund policy, fees already paid are non-refundable. Moving to a plan with fewer features, capacities or Services does not entitle the Manufacturer to any refund, credit or adjustment for the current billing period.",
-            },
-            {
-              type: "paragraph",
-              text: "Yumf may modify the fees applicable to its subscription plans for future renewal periods. Where such a change is likely to affect an existing subscription, Yumf will provide the Manufacturer with reasonable notice before the change takes effect.",
-            },
-            {
-              type: "paragraph",
-              text: "Unless otherwise indicated, applicable fees are exclusive of sales taxes, which are added where required by applicable laws.",
-            },
-            {
-              type: "paragraph",
-              text: "The Manufacturer remains responsible for complying with its tax, accounting and reporting obligations arising from its use of the Services. Yumf does not act as a tax, accounting or legal advisor and does not provide advice regarding such obligations.",
-            },
-            {
-              type: "paragraph",
-              text: "Where required by applicable laws, Yumf collects, reports and remits applicable taxes in respect of fees charged to the Manufacturer.",
+              text: "Payments may be processed by a third-party payment service provider. Yumf does not necessarily retain the complete payment method information used.",
             },
 
             {
               type: "heading",
               level: 3,
-              text: "39.3 Changes, Cancellation and Payment Default",
+              text: "39.2 – Plan Changes",
             },
             {
               type: "paragraph",
-              text: "The Manufacturer may change or cancel its subscription plan at any time in accordance with the procedures offered by the Platform. Any change takes effect in accordance with the terms communicated by Yumf at the time the plan is changed.",
+              text: "The Manufacturer may request to move to another subscription plan offered on the Platform, including the free plan, subject to the conditions, features and limits applicable to the target plan.",
             },
             {
               type: "paragraph",
-              text: "Unless otherwise indicated, cancellation of a paid subscription takes effect at the end of the current billing period. Until that date, the Manufacturer continues to have access to the features, capacities and Services associated with the subscribed plan.",
+              text: "When moving to a plan with lower limits or fewer features, Yumf may require the Manufacturer to first reduce or adjust its use or the configuration of its Club in order to comply with the conditions of the target plan. Yumf may prevent the plan change until those conditions are satisfied.",
             },
             {
               type: "paragraph",
-              text: "When the cancellation takes effect, the free plan becomes the plan applicable to the Club, provided that the Club satisfies the eligibility requirements of that plan.",
+              text: "Certain consequences of a plan change that do not prevent the change may be communicated to the Manufacturer before confirmation, including where the change may reduce access to certain features, data or capacities of the Platform.",
             },
             {
               type: "paragraph",
-              text: "If the Club’s use exceeds the limitations of the free plan, the Manufacturer must reduce its use to comply with the applicable limitations or subscribe to a plan that allows it to maintain the required features or capacities.",
+              text: "A plan change may result in a prorated adjustment of the applicable fees. Where such an adjustment results in a credit, the credit may be applied to the Manufacturer’s account and used toward future charges in accordance with the terms of the payment service provider. Except where required by applicable laws or expressly authorized by Yumf, such credit is not refundable in cash.",
             },
             {
               type: "paragraph",
-              text: "Yumf may identify resources that exceed the applicable limits in order to facilitate this transition, but the selection of resources to be deleted, disabled or modified remains the responsibility of the Manufacturer.",
+              text: "Moving to the free plan constitutes a plan change and not the removal of the Club. Subject to the limits and features of the free plan, the Club, its Members and the loyalty history associated with it continue to exist on the Platform.",
+            },
+
+            {
+              type: "heading",
+              level: 3,
+              text: "39.3 – Discontinuing Use of the Services",
             },
             {
               type: "paragraph",
-              text: "For as long as the Club does not comply with the limitations of the applicable plan, Yumf may limit access to certain features or Services until the situation is remedied.",
+              text: "A Manufacturer that no longer wishes to use a paid plan may reduce or adjust its use and the configuration of its Club in order to satisfy the conditions of the free plan and then move to that plan in accordance with this Section.",
             },
             {
               type: "paragraph",
-              text: "In the event of non-payment, a declined payment or an inability to collect amounts due, Yumf may suspend access to all or part of the features or Services associated with the applicable subscription plan, subject the Club to the limitations of another plan offered by Yumf, including the free plan where applicable, or exercise any other remedy available under these Terms or applicable laws.",
+              text: "Moving to the free plan does not automatically result in the Club ceasing to be published. A Manufacturer that wishes to permanently cease offering its Club on the Platform must contact Yumf and follow the process described in Section 40 – Removal of a Club.",
             },
           ],
         },
@@ -2248,67 +2203,59 @@ export const termsOfUseEn: LocalizedDocument = {
           content: [
             {
               type: "paragraph",
-              text: "The Manufacturer may, at any time, request the permanent removal of its Club from the Platform in accordance with the process established by Yumf.",
+              text: "A Manufacturer that wishes to permanently cease offering its Club on the Platform must first, where applicable, reduce or adjust its use and the configuration of its Club in order to move to the free plan in accordance with Section 39 – Subscription Plans.",
             },
+            {
+              type: "paragraph",
+              text: "Once the free plan applies, the Manufacturer may contact Yumf to request that its Club cease to be published. A Club cannot be permanently removed by the Manufacturer directly through the Platform.",
+            },
+
             {
               type: "heading",
               level: 3,
-              text: "Confirmation of Removal",
+              text: "40.1 – Review of the Request and Obligations to Members",
             },
             {
               type: "paragraph",
-              text: "Before permanently removing a Club, Yumf informs the Manufacturer of the principal consequences of that decision, including its impact on Club Members, Loyalty Benefits and Rewards that may be affected. The Manufacturer must confirm its request after reviewing this information.",
+              text: "Before a Club ceases to be published, Yumf may review the Club’s situation, including outstanding Points balances, Rewards that may still be claimed, confirmed Reward Requests and any other outstanding obligations relating to Members.",
             },
+            {
+              type: "paragraph",
+              text: "The Manufacturer remains responsible for the Points it has allowed to be awarded to its Members through its Club, as well as for commitments arising from the Programs and Rewards it has offered. The Manufacturer must manage those obligations in good faith before its Club can be permanently withdrawn.",
+            },
+            {
+              type: "paragraph",
+              text: "The removal of a Club may not be used to avoid existing obligations of the Manufacturer toward its Members. Yumf may delay or refuse a request to cease publication where it has reasonable grounds to believe that material obligations to Members remain outstanding or that additional measures are necessary to ensure an orderly discontinuation of the Club.",
+            },
+            {
+              type: "paragraph",
+              text: "Yumf may determine, in consultation with the Manufacturer where appropriate, the measures that must be taken before the Club ceases to be published, taking into account the circumstances of the Club, the Loyalty Benefits still in circulation and the Manufacturer’s outstanding obligations.",
+            },
+
             {
               type: "heading",
               level: 3,
-              text: "Consequences of Removal",
+              text: "40.2 – Effects of Removal",
             },
             {
               type: "paragraph",
-              text: "Effective upon removal, the Manufacturer loses access to the Club and to the features, Programs, management tools, operational data and other resources associated with it.",
+              text: "When Yumf confirms that the removal of the Club has taken effect, the Club ceases to be offered on the Platform and Members can no longer make new Eligible Purchases, accumulate new Loyalty Benefits or participate in new Programs within that Club.",
             },
             {
               type: "paragraph",
-              text: "Removal of a Club terminates Members’ participation in that Club and their ability to accumulate or use new Loyalty Benefits within it.",
+              text: "When a Club permanently ceases to be offered on the Platform, any Points that remain associated with that Club expire and cannot be transferred to another Club, converted into cash or give rise to compensation from Yumf. Such expiration does not, however, release the Manufacturer from obligations or liabilities that existed before the removal took effect, subject to these Terms and applicable laws.",
             },
             {
               type: "paragraph",
-              text: "Upon permanent removal of the Club, the Points associated with it expire in accordance with these Terms. Stamps and Product Cards remain subject to the expiration rules of the Program with which they are associated and, in all cases, can no longer be used once the Club is no longer offered on the Platform.",
+              text: "Stamps and Product Cards remain subject to the expiration rules of the Program with which they are associated.",
             },
             {
               type: "paragraph",
-              text: "Removal of a Club does not release the Manufacturer from obligations arising before the removal takes effect, including obligations relating to amounts due, Reward Requests already confirmed, Rewards that remain to be provided, tax obligations or any other obligation arising under these Terms or applicable laws.",
-            },
-            {
-              type: "heading",
-              level: 3,
-              text: "Data Retention and Use",
+              text: "Any Reward Request confirmed before the removal takes effect remains the responsibility of the Manufacturer in accordance with these Terms.",
             },
             {
               type: "paragraph",
-              text: "Removal of a Club does not necessarily result in the deletion of data generated through its use of the Platform.",
-            },
-            {
-              type: "paragraph",
-              text: "Subject to these Terms, the Privacy Policy and applicable laws, Yumf may retain, use or archive data where necessary to comply with its legal obligations, exercise or defend its rights, ensure the security and integrity of the Platform, or for any other purpose permitted by applicable laws.",
-            },
-            {
-              type: "paragraph",
-              text: "Yumf may also retain and continue to use aggregated, anonymized or de-identified data, as well as analytics, statistics, benchmarks, trends, models and other information assets derived from use of the Platform, in accordance with these Terms, the Privacy Policy and applicable laws.",
-            },
-            {
-              type: "paragraph",
-              text: "Removal of a Club does not deprive Yumf of its rights in such information assets or prevent their subsequent use, including for cross-platform ecosystem analyses, provided that such analyses do not permit a Member or Manufacturer to be identified directly or indirectly.",
-            },
-            {
-              type: "heading",
-              level: 3,
-              text: "Data Extraction and Transfer",
-            },
-            {
-              type: "paragraph",
-              text: "Except where required by applicable laws or where expressly permitted by a feature of the Platform, the Manufacturer may not require the extraction, delivery, recovery or transfer of commercial, analytical, historical or operational data generated by the Platform in relation to its Club.",
+              text: "Yumf may retain information and data associated with the Club where such retention remains necessary to comply with its legal obligations, protect the rights of Users, ensure the integrity of the Platform or in accordance with the Privacy Policy.",
             },
           ],
         },

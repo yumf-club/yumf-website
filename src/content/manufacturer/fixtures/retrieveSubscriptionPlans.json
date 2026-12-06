@@ -1,44 +1,890 @@
 {
-  "plans": [
-    {
-      "subscriptionPlanId": "1",
-      "name": {
-        "fr": "J’y goûte",
-        "en": "I Taste It"
-      },
-      "monthlyPrice": 0,
-      "currency": "CAD",
-      "displayOrder": 1
-    },
-    {
-      "subscriptionPlanId": "2",
-      "name": {
-        "fr": "J’aime ça",
-        "en": "I Like It"
-      },
-      "monthlyPrice": 69.99,
-      "currency": "CAD",
-      "displayOrder": 2
-    },
-    {
-      "subscriptionPlanId": "3",
-      "name": {
-        "fr": "J’adore ça",
-        "en": "I Love It"
-      },
-      "monthlyPrice": 149.99,
-      "currency": "CAD",
-      "displayOrder": 3
-    },
-    {
-      "subscriptionPlanId": "4",
-      "name": {
-        "fr": "J’en raffole!",
-        "en": "I'm Crazy about It!"
-      },
-      "monthlyPrice": 249.99,
-      "currency": "CAD",
-      "displayOrder": 4
+  "data": {
+    "retrieveSubscriptionPlans": {
+      "subscriptionPlans": [
+        {
+          "id": 1,
+          "name": "FREE",
+          "translationKey": "FREE",
+          "displayOrder": 1,
+          "translations": [
+            {
+              "value": "J'y goûte"
+            }
+          ],
+          "currentVersion": {
+            "id": 1,
+            "versionNumber": 1,
+            "effectiveStartDate": "2026-01-01T00:00:00.000Z",
+            "effectiveEndDate": null,
+            "prices": [
+              {
+                "id": 1,
+                "currency": "CAD",
+                "priceCentsPerMonth": 0
+              }
+            ]
+          },
+          "subscriptionPlanLimits": [
+            {
+              "id": 1,
+              "entityType": "MEMBER",
+              "limitType": "MAX_COUNT",
+              "limitValue": 250
+            },
+            {
+              "id": 2,
+              "entityType": "USER",
+              "limitType": "MAX_COUNT",
+              "limitValue": 2
+            },
+            {
+              "id": 3,
+              "entityType": "PRODUCT",
+              "limitType": "MAX_COUNT",
+              "limitValue": 5
+            },
+            {
+              "id": 4,
+              "entityType": "PRODUCT_FORMAT",
+              "limitType": "MAX_PRODUCT_FORMAT_PER_PRODUCT",
+              "limitValue": 1
+            },
+            {
+              "id": 5,
+              "entityType": "PRODUCT_FORMAT_PROMOTION",
+              "limitType": "MAX_ACTIVE_PRODUCT_FORMAT_PROMOTION",
+              "limitValue": 2
+            },
+            {
+              "id": 6,
+              "entityType": "POINT_OF_SALE",
+              "limitType": "MAX_COUNT",
+              "limitValue": 1
+            }
+          ],
+          "availablePrograms": [
+            {
+              "program": {
+                "id": 1,
+                "name": "GIFT",
+                "translationKey": "GIFT",
+                "displayOrder": 1,
+                "programType": "GIFT",
+                "translations": [
+                  {
+                    "value": "Cadeau"
+                  }
+                ]
+              }
+            }
+          ],
+          "availableFeatures": [
+            {
+              "feature": {
+                "id": 901,
+                "name": "MOBILE_APPLICATION",
+                "nameTranslations": [
+                  {
+                    "value": "Application mobile"
+                  }
+                ],
+                "descriptionTranslations": [
+                  {
+                    "value": "Permet aux membres d’utiliser la plateforme depuis une application mobile dédiée."
+                  }
+                ]
+              }
+            },
+            {
+              "feature": {
+                "id": 902,
+                "name": "BASIC_ANALYTICS",
+                "nameTranslations": [
+                  {
+                    "value": "Analytique de base"
+                  }
+                ],
+                "descriptionTranslations": [
+                  {
+                    "value": "Accédez à des statistiques simples pour suivre les performances globales de vos campagnes."
+                  }
+                ]
+              }
+            },
+            {
+              "feature": {
+                "id": 903,
+                "name": "DIRECT_SALE_SUPPORT",
+                "nameTranslations": [
+                  {
+                    "value": "Support pour vente directe"
+                  }
+                ],
+                "descriptionTranslations": [
+                  {
+                    "value": "Permet au fabricant de vendre ses produits directement aux membres via la plateforme."
+                  }
+                ]
+              }
+            },
+            {
+              "feature": {
+                "id": 904,
+                "name": "GROCERY_RECEIPT_RECOGNITION",
+                "nameTranslations": [
+                  {
+                    "value": "Reconnaissance des reçus d’épicerie"
+                  }
+                ],
+                "descriptionTranslations": [
+                  {
+                    "value": "Fonctionnalité intégrée permettant de reconnaître automatiquement les reçus d’épicerie soumis par les membres."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "name": "LIKE_IT",
+          "translationKey": "LIKE_IT",
+          "displayOrder": 2,
+          "translations": [
+            {
+              "value": "J'aime ça"
+            }
+          ],
+          "currentVersion": {
+            "id": 2,
+            "versionNumber": 1,
+            "effectiveStartDate": "2026-01-01T00:00:00.000Z",
+            "effectiveEndDate": null,
+            "prices": [
+              {
+                "id": 2,
+                "currency": "CAD",
+                "priceCentsPerMonth": 6999
+              }
+            ]
+          },
+          "subscriptionPlanLimits": [
+            {
+              "id": 7,
+              "entityType": "MEMBER",
+              "limitType": "MAX_COUNT",
+              "limitValue": 1000
+            },
+            {
+              "id": 8,
+              "entityType": "USER",
+              "limitType": "MAX_COUNT",
+              "limitValue": 4
+            },
+            {
+              "id": 9,
+              "entityType": "PRODUCT",
+              "limitType": "MAX_COUNT",
+              "limitValue": 10
+            },
+            {
+              "id": 10,
+              "entityType": "PRODUCT_FORMAT",
+              "limitType": "MAX_PRODUCT_FORMAT_PER_PRODUCT",
+              "limitValue": 2
+            },
+            {
+              "id": 11,
+              "entityType": "PRODUCT_FORMAT_PROMOTION",
+              "limitType": "MAX_ACTIVE_PRODUCT_FORMAT_PROMOTION",
+              "limitValue": 3
+            },
+            {
+              "id": 12,
+              "entityType": "POINT_OF_SALE",
+              "limitType": "MAX_COUNT",
+              "limitValue": 3
+            },
+            {
+              "id": 124,
+              "entityType": "BONUS_POINTS",
+              "limitType": "MAX_MONTHLY_BONUS_POINTS",
+              "limitValue": 50000
+            }
+          ],
+          "availablePrograms": [
+            {
+              "program": {
+                "id": 1,
+                "name": "GIFT",
+                "translationKey": "GIFT",
+                "displayOrder": 1,
+                "programType": "GIFT",
+                "translations": [
+                  {
+                    "value": "Cadeau"
+                  }
+                ]
+              }
+            },
+            {
+              "program": {
+                "id": 3,
+                "name": "BONUS_POINTS_DIRECT_SALE",
+                "translationKey": "BONUS_POINTS_DIRECT_SALE",
+                "displayOrder": 3,
+                "programType": "BONUS_POINTS_DIRECT_SALE",
+                "translations": [
+                  {
+                    "value": "Points bonis sur achat en direct"
+                  }
+                ]
+              }
+            }
+          ],
+          "availableFeatures": [
+            {
+              "feature": {
+                "id": 901,
+                "name": "MOBILE_APPLICATION",
+                "nameTranslations": [
+                  {
+                    "value": "Application mobile"
+                  }
+                ],
+                "descriptionTranslations": [
+                  {
+                    "value": "Permet aux membres d’utiliser la plateforme depuis une application mobile dédiée."
+                  }
+                ]
+              }
+            },
+            {
+              "feature": {
+                "id": 902,
+                "name": "BASIC_ANALYTICS",
+                "nameTranslations": [
+                  {
+                    "value": "Analytique de base"
+                  }
+                ],
+                "descriptionTranslations": [
+                  {
+                    "value": "Accédez à des statistiques simples pour suivre les performances globales de vos campagnes."
+                  }
+                ]
+              }
+            },
+            {
+              "feature": {
+                "id": 903,
+                "name": "DIRECT_SALE_SUPPORT",
+                "nameTranslations": [
+                  {
+                    "value": "Support pour vente directe"
+                  }
+                ],
+                "descriptionTranslations": [
+                  {
+                    "value": "Permet au fabricant de vendre ses produits directement aux membres via la plateforme."
+                  }
+                ]
+              }
+            },
+            {
+              "feature": {
+                "id": 904,
+                "name": "GROCERY_RECEIPT_RECOGNITION",
+                "nameTranslations": [
+                  {
+                    "value": "Reconnaissance des reçus d’épicerie"
+                  }
+                ],
+                "descriptionTranslations": [
+                  {
+                    "value": "Fonctionnalité intégrée permettant de reconnaître automatiquement les reçus d’épicerie soumis par les membres."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "name": "LOVE_IT",
+          "translationKey": "LOVE_IT",
+          "displayOrder": 3,
+          "translations": [
+            {
+              "value": "J'adore ça"
+            }
+          ],
+          "currentVersion": {
+            "id": 3,
+            "versionNumber": 1,
+            "effectiveStartDate": "2026-01-01T00:00:00.000Z",
+            "effectiveEndDate": null,
+            "prices": [
+              {
+                "id": 3,
+                "currency": "CAD",
+                "priceCentsPerMonth": 14999
+              }
+            ]
+          },
+          "subscriptionPlanLimits": [
+            {
+              "id": 15,
+              "entityType": "MEMBER",
+              "limitType": "MAX_COUNT",
+              "limitValue": 2500
+            },
+            {
+              "id": 16,
+              "entityType": "USER",
+              "limitType": "MAX_COUNT",
+              "limitValue": 6
+            },
+            {
+              "id": 17,
+              "entityType": "PRODUCT",
+              "limitType": "MAX_COUNT",
+              "limitValue": 15
+            },
+            {
+              "id": 18,
+              "entityType": "PRODUCT_FORMAT",
+              "limitType": "MAX_PRODUCT_FORMAT_PER_PRODUCT",
+              "limitValue": 3
+            },
+            {
+              "id": 19,
+              "entityType": "PRODUCT_FORMAT_PROMOTION",
+              "limitType": "MAX_ACTIVE_PRODUCT_FORMAT_PROMOTION",
+              "limitValue": 5
+            },
+            {
+              "id": 20,
+              "entityType": "POINT_OF_SALE",
+              "limitType": "MAX_COUNT",
+              "limitValue": 5
+            },
+            {
+              "id": 131,
+              "entityType": "BONUS_POINTS",
+              "limitType": "MAX_MONTHLY_BONUS_POINTS",
+              "limitValue": 100000
+            }
+          ],
+          "availablePrograms": [
+            {
+              "program": {
+                "id": 1,
+                "name": "GIFT",
+                "translationKey": "GIFT",
+                "displayOrder": 1,
+                "programType": "GIFT",
+                "translations": [
+                  {
+                    "value": "Cadeau"
+                  }
+                ]
+              }
+            },
+            {
+              "program": {
+                "id": 3,
+                "name": "BONUS_POINTS_DIRECT_SALE",
+                "translationKey": "BONUS_POINTS_DIRECT_SALE",
+                "displayOrder": 3,
+                "programType": "BONUS_POINTS_DIRECT_SALE",
+                "translations": [
+                  {
+                    "value": "Points bonis sur achat en direct"
+                  }
+                ]
+              }
+            },
+            {
+              "program": {
+                "id": 4,
+                "name": "BONUS_POINTS_BIRTHDAY",
+                "translationKey": "BONUS_POINTS_BIRTHDAY",
+                "displayOrder": 4,
+                "programType": "BONUS_POINTS_BIRTHDAY",
+                "translations": [
+                  {
+                    "value": "Points bonis pour anniversaire"
+                  }
+                ]
+              }
+            },
+            {
+              "program": {
+                "id": 5,
+                "name": "PRODUCT_CARD",
+                "translationKey": "PRODUCT_CARD",
+                "displayOrder": 5,
+                "programType": "PRODUCT_CARD",
+                "translations": [
+                  {
+                    "value": "Carte produit"
+                  }
+                ]
+              }
+            }
+          ],
+          "availableFeatures": [
+            {
+              "feature": {
+                "id": 901,
+                "name": "MOBILE_APPLICATION",
+                "nameTranslations": [
+                  {
+                    "value": "Application mobile"
+                  }
+                ],
+                "descriptionTranslations": [
+                  {
+                    "value": "Permet aux membres d’utiliser la plateforme depuis une application mobile dédiée."
+                  }
+                ]
+              }
+            },
+            {
+              "feature": {
+                "id": 902,
+                "name": "BASIC_ANALYTICS",
+                "nameTranslations": [
+                  {
+                    "value": "Analytique de base"
+                  }
+                ],
+                "descriptionTranslations": [
+                  {
+                    "value": "Accédez à des statistiques simples pour suivre les performances globales de vos campagnes."
+                  }
+                ]
+              }
+            },
+            {
+              "feature": {
+                "id": 903,
+                "name": "DIRECT_SALE_SUPPORT",
+                "nameTranslations": [
+                  {
+                    "value": "Support pour vente directe"
+                  }
+                ],
+                "descriptionTranslations": [
+                  {
+                    "value": "Permet au fabricant de vendre ses produits directement aux membres via la plateforme."
+                  }
+                ]
+              }
+            },
+            {
+              "feature": {
+                "id": 904,
+                "name": "GROCERY_RECEIPT_RECOGNITION",
+                "nameTranslations": [
+                  {
+                    "value": "Reconnaissance des reçus d’épicerie"
+                  }
+                ],
+                "descriptionTranslations": [
+                  {
+                    "value": "Fonctionnalité intégrée permettant de reconnaître automatiquement les reçus d’épicerie soumis par les membres."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": 4,
+          "name": "CRAZY_ABOUT_IT",
+          "translationKey": "CRAZY_ABOUT_IT",
+          "displayOrder": 4,
+          "translations": [
+            {
+              "value": "J'en raffole!"
+            }
+          ],
+          "currentVersion": {
+            "id": 4,
+            "versionNumber": 1,
+            "effectiveStartDate": "2026-01-01T00:00:00.000Z",
+            "effectiveEndDate": null,
+            "prices": [
+              {
+                "id": 4,
+                "currency": "CAD",
+                "priceCentsPerMonth": 24999
+              }
+            ]
+          },
+          "subscriptionPlanLimits": [
+            {
+              "id": 23,
+              "entityType": "MEMBER",
+              "limitType": "MAX_COUNT",
+              "limitValue": 5000
+            },
+            {
+              "id": 24,
+              "entityType": "USER",
+              "limitType": "MAX_COUNT",
+              "limitValue": 10
+            },
+            {
+              "id": 25,
+              "entityType": "PRODUCT",
+              "limitType": "MAX_COUNT",
+              "limitValue": 20
+            },
+            {
+              "id": 26,
+              "entityType": "PRODUCT_FORMAT",
+              "limitType": "MAX_PRODUCT_FORMAT_PER_PRODUCT",
+              "limitValue": 5
+            },
+            {
+              "id": 27,
+              "entityType": "PRODUCT_FORMAT_PROMOTION",
+              "limitType": "MAX_ACTIVE_PRODUCT_FORMAT_PROMOTION",
+              "limitValue": 10
+            },
+            {
+              "id": 28,
+              "entityType": "POINT_OF_SALE",
+              "limitType": "MAX_COUNT",
+              "limitValue": 10
+            },
+            {
+              "id": 138,
+              "entityType": "BONUS_POINTS",
+              "limitType": "MAX_MONTHLY_BONUS_POINTS",
+              "limitValue": 150000
+            }
+          ],
+          "availablePrograms": [
+            {
+              "program": {
+                "id": 1,
+                "name": "GIFT",
+                "translationKey": "GIFT",
+                "displayOrder": 1,
+                "programType": "GIFT",
+                "translations": [
+                  {
+                    "value": "Cadeau"
+                  }
+                ]
+              }
+            },
+            {
+              "program": {
+                "id": 3,
+                "name": "BONUS_POINTS_DIRECT_SALE",
+                "translationKey": "BONUS_POINTS_DIRECT_SALE",
+                "displayOrder": 3,
+                "programType": "BONUS_POINTS_DIRECT_SALE",
+                "translations": [
+                  {
+                    "value": "Points bonis sur achat en direct"
+                  }
+                ]
+              }
+            },
+            {
+              "program": {
+                "id": 4,
+                "name": "BONUS_POINTS_BIRTHDAY",
+                "translationKey": "BONUS_POINTS_BIRTHDAY",
+                "displayOrder": 4,
+                "programType": "BONUS_POINTS_BIRTHDAY",
+                "translations": [
+                  {
+                    "value": "Points bonis pour anniversaire"
+                  }
+                ]
+              }
+            },
+            {
+              "program": {
+                "id": 5,
+                "name": "PRODUCT_CARD",
+                "translationKey": "PRODUCT_CARD",
+                "displayOrder": 5,
+                "programType": "PRODUCT_CARD",
+                "translations": [
+                  {
+                    "value": "Carte produit"
+                  }
+                ]
+              }
+            },
+            {
+              "program": {
+                "id": 6,
+                "name": "DISCOUNT_CODE",
+                "translationKey": "DISCOUNT_CODE",
+                "displayOrder": 6,
+                "programType": "DISCOUNT_CODE",
+                "translations": [
+                  {
+                    "value": "Code promo"
+                  }
+                ]
+              }
+            },
+            {
+              "program": {
+                "id": 7,
+                "name": "GIFT_CARD",
+                "translationKey": "GIFT_CARD",
+                "displayOrder": 7,
+                "programType": "GIFT_CARD",
+                "translations": [
+                  {
+                    "value": "Carte-cadeau"
+                  }
+                ]
+              }
+            },
+            {
+              "program": {
+                "id": 8,
+                "name": "LEADERBOARD",
+                "translationKey": "LEADERBOARD",
+                "displayOrder": 8,
+                "programType": "LEADERBOARD",
+                "translations": [
+                  {
+                    "value": "Classement des points"
+                  }
+                ]
+              }
+            },
+            {
+              "program": {
+                "id": 9,
+                "name": "STAMP",
+                "translationKey": "STAMP",
+                "displayOrder": 9,
+                "programType": "STAMP",
+                "translations": [
+                  {
+                    "value": "Carte de timbres"
+                  }
+                ]
+              }
+            }
+          ],
+          "availableFeatures": [
+            {
+              "feature": {
+                "id": 901,
+                "name": "MOBILE_APPLICATION",
+                "nameTranslations": [
+                  {
+                    "value": "Application mobile"
+                  }
+                ],
+                "descriptionTranslations": [
+                  {
+                    "value": "Permet aux membres d’utiliser la plateforme depuis une application mobile dédiée."
+                  }
+                ]
+              }
+            },
+            {
+              "feature": {
+                "id": 902,
+                "name": "BASIC_ANALYTICS",
+                "nameTranslations": [
+                  {
+                    "value": "Analytique de base"
+                  }
+                ],
+                "descriptionTranslations": [
+                  {
+                    "value": "Accédez à des statistiques simples pour suivre les performances globales de vos campagnes."
+                  }
+                ]
+              }
+            },
+            {
+              "feature": {
+                "id": 903,
+                "name": "DIRECT_SALE_SUPPORT",
+                "nameTranslations": [
+                  {
+                    "value": "Support pour vente directe"
+                  }
+                ],
+                "descriptionTranslations": [
+                  {
+                    "value": "Permet au fabricant de vendre ses produits directement aux membres via la plateforme."
+                  }
+                ]
+              }
+            },
+            {
+              "feature": {
+                "id": 904,
+                "name": "GROCERY_RECEIPT_RECOGNITION",
+                "nameTranslations": [
+                  {
+                    "value": "Reconnaissance des reçus d’épicerie"
+                  }
+                ],
+                "descriptionTranslations": [
+                  {
+                    "value": "Fonctionnalité intégrée permettant de reconnaître automatiquement les reçus d’épicerie soumis par les membres."
+                  }
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "id": 5,
+          "name": "CUSTOM",
+          "translationKey": "CUSTOM",
+          "displayOrder": 5,
+          "translations": [
+            {
+              "value": "Personnalisé"
+            }
+          ],
+          "currentVersion": {
+            "id": 53,
+            "versionNumber": 1,
+            "effectiveStartDate": "2026-01-01T00:00:00.000Z",
+            "effectiveEndDate": null,
+            "prices": []
+          },
+          "subscriptionPlanLimits": [],
+          "availablePrograms": [
+            {
+              "program": {
+                "id": 1,
+                "name": "GIFT",
+                "translationKey": "GIFT",
+                "displayOrder": 1,
+                "programType": "GIFT",
+                "translations": [
+                  {
+                    "value": "Cadeau"
+                  }
+                ]
+              }
+            },
+            {
+              "program": {
+                "id": 3,
+                "name": "BONUS_POINTS_DIRECT_SALE",
+                "translationKey": "BONUS_POINTS_DIRECT_SALE",
+                "displayOrder": 3,
+                "programType": "BONUS_POINTS_DIRECT_SALE",
+                "translations": [
+                  {
+                    "value": "Points bonis sur achat en direct"
+                  }
+                ]
+              }
+            },
+            {
+              "program": {
+                "id": 4,
+                "name": "BONUS_POINTS_BIRTHDAY",
+                "translationKey": "BONUS_POINTS_BIRTHDAY",
+                "displayOrder": 4,
+                "programType": "BONUS_POINTS_BIRTHDAY",
+                "translations": [
+                  {
+                    "value": "Points bonis pour anniversaire"
+                  }
+                ]
+              }
+            },
+            {
+              "program": {
+                "id": 5,
+                "name": "PRODUCT_CARD",
+                "translationKey": "PRODUCT_CARD",
+                "displayOrder": 5,
+                "programType": "PRODUCT_CARD",
+                "translations": [
+                  {
+                    "value": "Carte produit"
+                  }
+                ]
+              }
+            },
+            {
+              "program": {
+                "id": 6,
+                "name": "DISCOUNT_CODE",
+                "translationKey": "DISCOUNT_CODE",
+                "displayOrder": 6,
+                "programType": "DISCOUNT_CODE",
+                "translations": [
+                  {
+                    "value": "Code promo"
+                  }
+                ]
+              }
+            },
+            {
+              "program": {
+                "id": 7,
+                "name": "GIFT_CARD",
+                "translationKey": "GIFT_CARD",
+                "displayOrder": 7,
+                "programType": "GIFT_CARD",
+                "translations": [
+                  {
+                    "value": "Carte-cadeau"
+                  }
+                ]
+              }
+            },
+            {
+              "program": {
+                "id": 8,
+                "name": "LEADERBOARD",
+                "translationKey": "LEADERBOARD",
+                "displayOrder": 8,
+                "programType": "LEADERBOARD",
+                "translations": [
+                  {
+                    "value": "Classement des points"
+                  }
+                ]
+              }
+            },
+            {
+              "program": {
+                "id": 9,
+                "name": "STAMP",
+                "translationKey": "STAMP",
+                "displayOrder": 9,
+                "programType": "STAMP",
+                "translations": [
+                  {
+                    "value": "Carte de timbres"
+                  }
+                ]
+              }
+            }
+          ],
+          "availableFeatures": []
+        }
+      ]
     }
-  ]
+  }
 }

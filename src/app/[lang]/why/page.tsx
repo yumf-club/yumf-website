@@ -23,7 +23,7 @@ export default async function WhyPage({ params }: WhyPageProps) {
     <>
       <WhyHero content={content.hero} language={lang} />
       <WhyRelationship content={content.relationship} />
-      <WhyCommunity content={content.community} />
+      <WhyCommunity content={content.community} language={lang} />
       <WhyVision content={content.vision} language={lang} />
     </>
   );

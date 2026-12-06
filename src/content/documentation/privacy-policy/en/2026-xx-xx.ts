@@ -1174,7 +1174,7 @@ export const privacyPolicyEn2026XXXX = {
                 "Receipt processing;",
                 "features that use artificial intelligence;",
                 "data analytics;",
-                "payment and subscription processing;",
+                "payment and subscription processing, and billing;",
                 "any other functionality necessary to provide the Services.",
               ],
             },

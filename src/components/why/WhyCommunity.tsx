@@ -9,9 +9,10 @@ type WhyCommunityContent =
 
 type WhyCommunityProps = {
   content: WhyCommunityContent;
+    language: "fr" | "en";
 };
 
-export function WhyCommunity({ content }: WhyCommunityProps) {
+export function WhyCommunity({ content, language }: WhyCommunityProps) {
   return (
     <section className="border-b border-neutral-200 px-6 py-20 sm:px-8 sm:py-24 lg:px-12 lg:py-32">
       <div className="mx-auto flex max-w-7xl flex-col items-center text-center">
@@ -44,9 +45,12 @@ export function WhyCommunity({ content }: WhyCommunityProps) {
           </p>
 
           <div className="mt-8">
-            <CTAButton href="/why" variant="secondary">
-              {content.cta}
-            </CTAButton>
+<CTAButton
+  href={`/${language}/documentation/why-yumf-exists`}
+  variant="secondary"
+>
+  {content.cta}
+</CTAButton>
           </div>
         </div>
       </div>
